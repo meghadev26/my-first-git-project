@@ -11,7 +11,7 @@ public class Functions11 {
     int a = sc.nextInt();
     int b = sc.nextInt();
     int c = sc.nextInt();
-
-     printAverage(a,b,c);
+    
+    printAverage(a,b,c);
    }
 }
