@@ -13,6 +13,7 @@ public class Function2 {
 
     int sum = calculateSum(a, b);
     System.out.println("Sum of 2numbers is : "+ sum);
+    sc.close();
    }
 }
 
