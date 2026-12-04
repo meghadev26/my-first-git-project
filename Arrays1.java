@@ -1,6 +1,6 @@
 public class Arrays1 {
     public static void main(String[] args) {
-        int[] marks = new int[3];
+        int[] marks = new int[3]; // or "int marks[] = new int[3]"
         marks[0] = 97; //Physics
         marks[1] = 98; //Chemistry
         marks[2] = 95; //Mathematics
