@@ -6,7 +6,7 @@ public class Strings15 {
         sb.insert(2, 'i');
         System.out.println((sb));
 
-        //Delete the extra 'n
+        //Delete the extra 'i'
         sb.delete(2, 3);
         System.out.println(sb);
     }
