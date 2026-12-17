@@ -7,9 +7,9 @@ public class BubbleSorting {
     }
     public static void main(String[] args) {
         int arr[] = {7,8,3,2,1};
-
+         //time complexity = 0(n^2)
         //bubble sort
-        for(int i=0; i<arr.length-1; i++) {
+        for(int i=0; i<arr.length-1; i++) { // n-1
             for(int j=0; j<arr.length-i-1; j++) {
                 if(arr[j] > arr[j+1]) {
                     //swap
